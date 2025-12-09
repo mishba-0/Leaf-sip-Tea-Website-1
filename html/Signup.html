@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="./signup.css">
+    <title>signup page</title>
+</head>
+
+<body>
+    <section class="customer-page section-ptb">
+        <div class="container">
+            <div class="row">
+                <div class="col">
+                    <div class="log-acc-page" id="recover">
+                        <form method="post" action="/account/recover" accept-charset="UTF-8"><input type="hidden"
+                                name="form_type" value="recover_customer_password"><input type="hidden" name="utf8"
+                                value="✓">
+
+                      </form>
+
+                      
+                    <div class="log-acc-page" id="signup">
+                        <div class="acc-page">
+                            <div class="signup">
+                                <form method="post" action="/account/signup" id="customer_signp" accept-charset="UTF-8"
+                                    data-login-with-shop-sign-in="true"><input type="hidden" name="form_type"
+                                        value="customer_login"><input type="hidden" name="utf8" value="✓">
+
+                                    <div class="login-form-container">
+                                        <div class="title-text">
+                                            <h2>Sign Up</h2>
+                                            <p>Please login below account detail</p>
+                                        </div>
+                                        <ul class="fill-form">
+                                            <li class="log-email">
+
+                                                <input type="email" name="customer[email]" id="CustomerEmail"
+                                                    class="input-full" placeholder="Email" autocorrect="off"
+                                                    autocapitalize="off" autofocus="" required>
+                                            </li>
+
+                                            <li class="log-pwd">
+
+                                                <input type="password" name="customer[password]" id="CustomerPassword"
+                                                    class="input-full" placeholder="Password" required>
+                                            </li>
+
+                                            <li class="form-toggle-btn">
+                                                <div class="form-action-button">
+                                                    <button class="btn btn-style1" type="button"
+                                                        onclick="window.location.href='../index.html'">Submit</button>
+                                                    <a href="../html/Forgot password.html">Forgot your password?</a>
+
+                                                </div>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                </form>
+                            </div>
+                        </div>
+                        <div class="acc-page">
+                            <div class="side-form-wrap">
+                                <div class="acc-title">
+                                    <h6>Don't have an account?</h6>
+                                    <div class="account-optional-action">
+                                        <a href="../html/Create account .html" class="btn-style1" id="customer_register_link">Create
+                                            account</a>
+                                    </div>
+                                </div>
+                                <div class="term-privacy">
+                                    <p class="term-con">
+                                        <span><sup>*</sup></span>
+                                        <a href="" target="_blank">Terms &amp; conditions.</a>
+                                    </p>
+                                    <p class="pri-pol">
+                                        <span>Your privacy and security are important to us. For more information on how
+                                            we use your data read our<a href="" target="_blank">privacy
+                                                policy</a></span>
+                                    </p>
+                                </div>
+                            </div>
+                        </div>
+
+                    </div>
+
+</body>
+
+</html>

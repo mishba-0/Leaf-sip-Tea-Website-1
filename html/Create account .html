@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="../html/Create account.css">
+    <title>Create_page</title>
+</head>
+<body>
+    <section class="customer-page section-ptb">
+  <div class="container">
+    <div class="row">
+      <div class="col">
+        <div class="log-acc-page">
+          <div class="acc-page">
+            <div class="registers">
+              <form method="post" action="/account" id="create_customer" accept-charset="UTF-8" data-login-with-shop-sign-up="true">
+                <input type="hidden" name="form_type" value="create_customer">
+                <input type="hidden" name="utf8" value="✓">
+
+                <div class="login-form-container">
+                  <div class="title-text">
+                    <h2>Create Account</h2>
+                    <p>Please register below account detail</p>
+                  </div>
+
+                  <ul class="fill-form">
+                    <li class="fname">
+                      <input type="text" name="customer[first_name]" id="FirstName" class="input-full" placeholder="First Name" autocapitalize="words" autofocus required>
+                    </li>
+                    <li class="lname">
+                      <input type="text" name="customer[last_name]" id="LastName" class="input-full" placeholder="Last Name" autocapitalize="words" required>
+                    </li>
+                    <li class="log-email">
+                      <input type="email" name="customer[email]" id="Email" class="input-full" placeholder="Email" autocorrect="off" autocapitalize="off" required>
+                    </li>
+                    <li class="log-pwd">
+                      <input type="password" name="customer[password]" id="CreatePassword" class="input-full" placeholder="Password" required>
+                    </li>
+                    <li class="form-toggle-btn">
+                      <div class="form-action-button">
+                        <a href="../index.html" class="btn btn-style1">Create an account</a>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+              </form>
+            </div>
+          </div>
+
+         
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+</body>
+
+</html>

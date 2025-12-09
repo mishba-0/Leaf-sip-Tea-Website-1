@@ -1,0 +1,128 @@
+/* General Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+/* Body */
+body {
+ background-image: url("../image/teas\ 2.jpg");
+ background-position: center;
+ background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+}
+
+/* Container */
+.customer-page {
+  width: 100%;
+  max-width: 400px;
+  margin: 2rem auto;
+}
+
+/* Form Wrapper */
+.log-acc-page {
+  background-color: #f1966c;
+  padding: 2rem;
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  margin-bottom: 1.5rem;
+}
+
+/* Titles */
+.title-text h2 {
+  color: #A0522D;
+  font-size: 1.8rem;
+  margin-bottom: 0.5rem;
+  text-align: center;
+}
+.title-text p {
+  font-size: 0.95rem;
+  color: #6b4b3a;
+  text-align: center;
+  margin-bottom: 1.5rem;
+}
+
+/* Form inputs */
+.fill-form li {
+  list-style: none;
+  margin-bottom: 1rem;
+}
+.input-full {
+  width: 100%;
+  padding: 0.6rem 0.8rem;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+  outline: none;
+  font-size: 1rem;
+  transition: border-color 0.3s;
+}
+.input-full:focus {
+  border-color: #A0522D;
+}
+
+/* Buttons */
+.btn-style1 {
+  background-color: #A0522D;
+  color: white;
+  border: none;
+  padding: 0.6rem 1.2rem;
+  border-radius: 25px;
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.3s;
+}
+.btn-style1:hover {
+  background-color: #fff5e1;
+  color: #A0522D;
+  border: 1px solid #A0522D;
+}
+
+/* Links */
+a {
+  color: #f1ded5;
+  text-decoration: none;
+  font-size: 0.9rem;
+  transition: color 0.3s;
+}
+a:hover {
+  color: #D2691E;
+}
+
+/* Side form */
+.side-form-wrap {
+  text-align: center;
+  margin-top: 1.5rem;
+}
+.acc-title h6 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+.account-optional-action a {
+  display: inline-block;
+  margin-top: 0.5rem;
+}
+
+/* Terms and Privacy */
+.term-privacy p {
+  font-size: 0.75rem;
+  color: #6b4b3a;
+  margin-top: 0.5rem;
+}
+.term-privacy a {
+  color: #A0522D;
+}
+
+/* Responsive */
+@media(max-width: 480px) {
+  .customer-page {
+    padding: 0 1rem;
+  }
+  .log-acc-page {
+    padding: 1.5rem;
+  }
+}

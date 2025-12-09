@@ -1,0 +1,111 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+  
+}
+
+
+body{
+    background-image: url(../image/teas3.jpg);
+  background-size: cover;
+  background-repeat: no-repeat;
+}
+
+/* Container */
+.customer-page {
+  padding: 60px 20px;
+  /* background-color: #f9f9f9; */
+}
+
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Form layout */
+.log-acc-page {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 40px;
+  background: #da9270a8;
+  padding: 30px;
+  border-radius: 12px;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+}
+
+.acc-page {
+  flex: 1;
+  min-width: 300px;
+}
+
+.title-text h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+}
+
+.title-text p {
+  color: #555;
+}
+
+.fill-form {
+  list-style: none;
+}
+
+.fill-form li {
+  margin-bottom: 15px;
+}
+
+.input-full {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  font-size: 16px;
+}
+
+.input-full:focus {
+  outline: none;
+  border-color: #A0522D;
+}
+
+.btn-style1 {
+  background-color: #A0522D;
+  color: white;
+  padding: 12px 25px;
+  border-radius: 50px;
+  border: none;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+.btn-style1:hover {
+  background-color: #8B4513;
+}
+
+/* Side form (login section) */
+.side-form-wrap {
+  background-color: #f1f1f1;
+  padding: 20px;
+  border-radius: 12px;
+}
+
+.side-form-wrap .acc-title h6 {
+  margin-bottom: 10px;
+}
+
+/* Terms & privacy */
+.term-privacy p {
+  font-size: 12px;
+  color: #555;
+  margin-top: 10px;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .log-acc-page {
+    flex-direction: column;
+  }
+}
